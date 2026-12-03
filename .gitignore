@@ -1,0 +1,28 @@
+node_modules/
+android-app/app/build/
+android-app/build/
+android-app/.gradle/
+android-app/local.properties
+android-app/__pycache__/
+__pycache__/
+*.pyc
+.trae-html-share-packages/
+.DS_Store
+.bak_*.html
+.workbuddy/
+.playwright-cli/
+
+# 本地内部文档（决策台账 / 工作流 / 出包确认），含内部信息，不随仓库分发
+docs/DATA_SPEC.md
+docs/DECISIONS.md
+docs/WORKFLOW.md
+docs/BUILD_APPROVAL.md
+
+# 本地工程脚本（内部验证用，不随仓库分发）
+tools/
+
+# 本地签名密钥（build.py 首次运行自动生成，不入库）
+android-app/keystore/
+
+# apksigner v4 辅助产物
+*.idsig
